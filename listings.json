@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T20:57Z",
+ "updated": "2026-11-29T20:58Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -677,6 +677,27 @@
    "status": "active",
    "url": "https://www.redfin.com/MO/Saint-Louis/31-Midpark-Ln-63124/home/93480459",
    "id": "31-midpark-ln"
+  },
+  {
+   "address": "33 Clermont Ln, Ladue, MO 63124",
+   "baths": 3.5,
+   "beds": 4,
+   "bucket": "movein",
+   "elementary": "Conway",
+   "firstSeen": "2026-11-29",
+   "lat": 38.6527431,
+   "lng": -90.4030572,
+   "lot": 0.87,
+   "note": "MLS 26069270 (Janet McAfee), new ~11/28; 1949 mid-century modern in Clermont Park on level 0.87 ac, pool, sunroom, 3-car garage, LL bedroom + wine room; 'needs a little love'. Status: active per 4salestlouis MARIS + Redfin + Estately, 11/29 (Realtor.com 429).",
+   "photo": "https://ssl.cdn-redfin.com/photo/156/islphoto/270/genIslnoResize.26069270_0.webp",
+   "price": 1100000,
+   "source": "4salestlouis.com (MARIS) / Redfin",
+   "sqft": 4627,
+   "status": "active",
+   "stories": "split-level (multi-level, bedrooms a few steps up)",
+   "url": "https://www.redfin.com/MO/Saint-Louis/33-Clermont-Ln-63124/home/93472398",
+   "yearBuilt": 1949,
+   "id": "33-clermont-ln"
   },
   {
    "address": "4 Colonial Hills Pkwy, 63141",
