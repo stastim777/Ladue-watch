@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:57Z",
+ "updated": "2026-12-02T15:56Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -361,9 +361,10 @@
    "lat": 38.668991,
    "lng": -90.362065,
    "lot": 0.29,
-   "note": "Only vacant lot under $400K in the district right now.",
+   "note": "Vacant 0.29-ac build lot in Olivette, MLS 26050451 (New World Realty); cut $25K to $224,900 on 12/2. Status: active per Zillow alert 12/2 + Redfin + 4salestlouis + BHHS Select, 12/2.",
    "photo": "https://ssl.cdn-redfin.com/photo/156/bigphoto/451/26050451_2.jpg",
-   "price": 249900,
+   "prevPrice": 249900,
+   "price": 224900,
    "source": "Redfin",
    "status": "active",
    "url": "https://www.redfin.com/MO/Saint-Louis/17-Bon-Price-Ter-63132/home/144667345",
