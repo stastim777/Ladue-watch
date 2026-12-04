@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:56Z",
+ "updated": "2026-12-04T20:56Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -445,9 +445,10 @@
    "lat": 38.6729634,
    "lng": -90.3799457,
    "lot": 0.35,
-   "note": "Coming Soon 11/16, MLS 26066797 (Compass); updated 1954 split-bedroom ranch on 0.35 ac in Crabapple Court (Olivette), level fenced yard, HVAC 2020; priced near land value, rebuild or move-in. Status: coming soon per Zillow alert + 4salestlouis (School District: Ladue) + Estately, 11/16 (Realtor.com 429; Redfin detail blocked).",
+   "note": "Coming Soon 11/16, MLS 26066797 (Compass); updated 1954 split-bedroom ranch on 0.35 ac in Crabapple Court (Olivette), level fenced yard, HVAC 2020; priced near land value, rebuild or move-in. Cut $10,100 to $379,900 on 12/4. Status: active per Zillow alert + Estately + Redfin district page, 12/4.",
    "photo": "https://ssl.cdn-redfin.com/photo/156/islphoto/797/genIslnoResize.26066797_0.webp",
-   "price": 390000,
+   "prevPrice": 390000,
+   "price": 379900,
    "source": "Zillow alert",
    "sqft": 1375,
    "status": "active",
