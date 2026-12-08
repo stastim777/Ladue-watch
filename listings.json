@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:57Z",
+  "updated": "2026-12-08T15:58Z",
   "listings": [
     {
       "address": "1 Crabapple Ct, 63132",
@@ -871,6 +871,27 @@
       "url": "https://www.redfin.com/MO/Saint-Louis/8-Granada-Way-63124/home/93471787",
       "yearBuilt": 1940,
       "id": "8-granada-way"
+    },
+    {
+      "address": "809 Renee Ln, Creve Coeur, MO 63141",
+      "baths": 1.5,
+      "beds": 3,
+      "bucket": "land",
+      "elementary": "Spoede",
+      "firstSeen": "2026-12-08",
+      "lat": 38.6702924,
+      "lng": -90.4271302,
+      "lot": 0.28,
+      "note": "New 12/7, MLS 26075629 (EXP Realty); 1956 traditional in Wir-Don Meadows, Ladue SD (Spoede/Ladue Middle/LHWHS); priced near land value, teardown/rebuild candidate. Open house 12/13 1-3pm. Status: active per Zillow alert 12/7 + 4salestlouis MARIS + Redfin, 12/8 (Realtor.com 429).",
+      "photo": "https://ssl.cdn-redfin.com/photo/156/bigphoto/629/26075629_0.jpg",
+      "price": 379900,
+      "source": "Zillow alert + Redfin + 4salestlouis",
+      "sqft": 1308,
+      "status": "active",
+      "stories": "unknown",
+      "url": "https://www.redfin.com/MO/Saint-Louis/809-Renee-Ln-63141/home/93463729",
+      "yearBuilt": 1956,
+      "id": "809-renee-ln"
     },
     {
       "address": "817 Larkin Ave, 63141",
