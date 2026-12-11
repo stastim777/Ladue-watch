@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:57Z",
+ "updated": "2026-12-11T20:57Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -889,7 +889,7 @@
    "sqft": 1308,
    "status": "active",
    "stories": "unknown",
-   "unverified": "status unclear 12/10: pulled from MARIS sites, Zillow says not for sale",
+   "unverified": "likely withdrawn: off Redfin district list, 4salestlouis, estately and BHHS Select as of 12/11; Realtor.com 429",
    "url": "https://www.redfin.com/MO/Saint-Louis/809-Renee-Ln-63141/home/93463729",
    "yearBuilt": 1956,
    "id": "809-renee-ln"
