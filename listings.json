@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:57Z",
+ "updated": "2026-12-16T15:56Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -84,6 +84,22 @@
    "url": "https://www.redfin.com/MO/Saint-Louis/10147-Fieldcrest-Ln-63124/home/93491186",
    "yearBuilt": 2018,
    "id": "10147-fieldcrest-ln"
+  },
+  {
+   "address": "1033 Dolores Ave, 63132",
+   "baths": 4.5,
+   "beds": 5,
+   "bucket": "movein",
+   "firstSeen": "2026-12-16",
+   "hidden": "true 2-story: to-be-built, 4 beds on 2nd floor + 1 in LL, no main-floor primary (Redfin, 12/16)",
+   "note": "To-be-built by Weber Enterprises, MLS 26077103 (Coldwell Banker Gundaker), new 12/16. Status: active per Redfin + estately, 12/16.",
+   "price": 1295000,
+   "source": "Redfin",
+   "sqft": 4000,
+   "status": "active",
+   "stories": "2 story",
+   "url": "https://www.redfin.com/MO/Saint-Louis/1033-Dolores-Ave-63132/home/93462456",
+   "id": "1033-dolores-ave"
   },
   {
    "address": "10446 Anzeiger Ave, 63131",
