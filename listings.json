@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:56Z",
+ "updated": "2026-12-18T20:57Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -461,13 +461,13 @@
    "lat": 38.6729634,
    "lng": -90.3799457,
    "lot": 0.35,
-   "note": "Coming Soon 11/16, MLS 26066797 (Compass); updated 1954 split-bedroom ranch on 0.35 ac in Crabapple Court (Olivette), level fenced yard, HVAC 2020; priced near land value, rebuild or move-in. Cut $10,100 to $379,900 on 12/4. Status: active per Zillow alert + Estately + Redfin district page, 12/4.",
+   "note": "Coming Soon 11/16, MLS 26066797 (Compass); updated 1954 split-bedroom ranch on 0.35 ac in Crabapple Court (Olivette), priced near land value. Cut to $379,900 12/4. Off market by 12/18: removed from 4salestlouis (404), BHHS Select (410 Gone), stlouismissourihomes (not found), Estately and the Redfin district list (Realtor.com 429) \u2014 withdrawn or closed, 12/18.",
    "photo": "https://ssl.cdn-redfin.com/photo/156/islphoto/797/genIslnoResize.26066797_0.webp",
    "prevPrice": 390000,
    "price": 379900,
    "source": "Zillow alert",
    "sqft": 1375,
-   "status": "active",
+   "status": "sold",
    "stories": "1 story (ranch)",
    "url": "https://www.redfin.com/MO/Saint-Louis/21-Crabapple-Ct-63132/home/93462209",
    "yearBuilt": 1954,
