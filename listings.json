@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:57Z",
+ "updated": "2026-12-20T20:57Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -50,13 +50,13 @@
    "lat": 38.6438413,
    "lng": -90.4241356,
    "lot": 1.04,
-   "note": "MLS 26017771 (Frontenac, Vouga Estates, $25/mo HOA); listed 4/14 at $1.299M, contracts fell through Apr, Jun and again ~Dec; cut to $1.249M 8/2, relisted 10/16, cut to $1.224M 11/10. 2-car garage, minimal flood risk. Status: back to active per 4salestlouis (ACTIVE) + Estately (Active) + Redfin active list, 12/7; Realtor.com 429.",
+   "note": "MLS 26017771 (Frontenac, Vouga Estates, $25/mo HOA); listed 4/14 at $1.299M, contracts fell through Apr, Jun and again ~Dec; cut to $1.249M 8/2, relisted 10/16, cut to $1.224M 11/10. 2-car garage, minimal flood risk. Status: pending (under contract again) per 4salestlouis (ACTIVE UNDER CONTRACT) + Estately (Contingent), 12/20; off Redfin active list; Realtor.com 429.",
    "photo": "https://ssl.cdn-redfin.com/photo/156/bigphoto/771/26017771_2.jpg",
    "prevPrice": 1249000,
    "price": 1224000,
    "source": "Redfin",
    "sqft": 3799,
-   "status": "active",
+   "status": "pending",
    "stories": "1 story ranch (MARIS); Redfin lists 2 levels, 1 main-floor bedroom",
    "unverified": "stories/layout",
    "url": "https://www.redfin.com/MO/Saint-Louis/10-Vouga-Ln-63131/home/93481093",
@@ -396,13 +396,14 @@
    "lat": 38.6174455,
    "lng": -90.3721505,
    "lot": 2.35,
-   "note": "Listed 9/29, MLS 26062618, Dielmann Sotheby's; 2.35 ac at end of Ladue cul-de-sac, main-floor primary suite, 3 beds up, new roof 2025, 3-car garage, Overbrook Estates HOA $125/mo. Status: active per Redfin + 4salestlouis, 10/8 (Realtor.com 429).",
+   "note": "Listed 9/29, MLS 26062618, Dielmann Sotheby's; 2.35 ac at end of Ladue cul-de-sac, main-floor primary suite, 3 beds up, new roof 2025, 3-car garage, Overbrook Estates HOA $125/mo. Status: active per Redfin + 4salestlouis, 10/8; on 12/20 missing from Redfin district list and Estately Ladue, 4salestlouis detail page 404 (likely withdrawn/expired or sold; Realtor.com blocked) - not changed until a source confirms.",
    "photo": "https://ssl.cdn-redfin.com/photo/156/bigphoto/618/26062618_0.jpg",
    "price": 1395000,
    "source": "Redfin",
    "sqft": 3628,
    "status": "active",
    "stories": "1.5 story, main-floor primary",
+   "unverified": "status: dropped off active lists 12/20",
    "url": "https://www.redfin.com/MO/Saint-Louis/18-Overbrook-Dr-63124/home/93500622",
    "yearBuilt": 1993,
    "id": "18-overbrook-dr"
