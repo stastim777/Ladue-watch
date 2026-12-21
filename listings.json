@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:57Z",
+ "updated": "2026-12-21T15:58Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -900,12 +900,12 @@
    "lat": 38.6702924,
    "lng": -90.4271302,
    "lot": 0.28,
-   "note": "New 12/7, MLS 26075629 (EXP Realty); 1956 traditional in Wir-Don Meadows, Ladue SD (Spoede/Ladue Middle/LHWHS); priced near land value, teardown/rebuild candidate. Open house 12/13 1-3pm. Status: active per Zillow alert 12/12 + 4salestlouis MARIS (5 DOM) + back on Redfin district list, 12/12 (Realtor.com 429).",
+   "note": "New 12/7, MLS 26075629 (EXP Realty); 1956 traditional in Wir-Don Meadows, Ladue SD (Spoede/Ladue Middle/LHWHS); priced near land value, teardown/rebuild candidate. Status: pending per 4salestlouis MARIS (PENDING, 14 DOM) + BHHS Select (Pending), 12/21; off Redfin district list (Realtor.com not reachable).",
    "photo": "https://ssl.cdn-redfin.com/photo/156/bigphoto/629/26075629_0.jpg",
    "price": 379900,
    "source": "Zillow alert + Redfin + 4salestlouis",
    "sqft": 1308,
-   "status": "active",
+   "status": "pending",
    "stories": "unknown",
    "url": "https://www.redfin.com/MO/Saint-Louis/809-Renee-Ln-63141/home/93463729",
    "yearBuilt": 1956,
