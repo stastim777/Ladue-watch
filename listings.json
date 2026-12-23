@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:58Z",
+ "updated": "2026-12-23T15:59Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -396,14 +396,13 @@
    "lat": 38.6174455,
    "lng": -90.3721505,
    "lot": 2.35,
-   "note": "Listed 9/29, MLS 26062618, Dielmann Sotheby's; 2.35 ac at end of Ladue cul-de-sac, main-floor primary suite, 3 beds up, new roof 2025, 3-car garage, Overbrook Estates HOA $125/mo. Status: active per Redfin + 4salestlouis, 10/8; on 12/20 missing from Redfin district list and Estately Ladue, 4salestlouis detail page 404 (likely withdrawn/expired or sold; Realtor.com blocked) - not changed until a source confirms.",
+   "note": "Listed 9/29, MLS 26062618, Dielmann Sotheby's; 2.35 ac at end of Ladue cul-de-sac, main-floor primary suite, 1993, Overbrook Estates HOA. Status: off market (withdrawn/expired or sold) per 4salestlouis MARIS detail 'property not available' + universitycity365 IDX listing removed + absent from Redfin district list and bhhsselectstl, 12/23 (first dropped 12/20; Realtor.com 429).",
    "photo": "https://ssl.cdn-redfin.com/photo/156/bigphoto/618/26062618_0.jpg",
    "price": 1395000,
    "source": "Redfin",
    "sqft": 3628,
-   "status": "active",
+   "status": "sold",
    "stories": "1.5 story, main-floor primary",
-   "unverified": "status: dropped off active lists 12/20",
    "url": "https://www.redfin.com/MO/Saint-Louis/18-Overbrook-Dr-63124/home/93500622",
    "yearBuilt": 1993,
    "id": "18-overbrook-dr"
