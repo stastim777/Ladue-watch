@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:59Z",
+ "updated": "2026-12-26T15:57Z",
  "listings": [
   {
    "address": "1 Crabapple Ct, 63132",
@@ -865,6 +865,25 @@
    "url": "https://www.redfin.com/MO/Saint-Louis/7-Loren-Woods-Dr-63124/home/93472041",
    "yearBuilt": 1942,
    "id": "7-loren-woods-dr"
+  },
+  {
+   "address": "744 Cherry Tree Ln, Olivette, MO 63132",
+   "beds": 5,
+   "bucket": "movein",
+   "elementary": "Old Bonhomme",
+   "firstSeen": "2026-12-26",
+   "hidden": "lot 0.20 ac, under 0.25 ac minimum; to-be-built, completion late summer 2027 (4salestlouis MARIS, 12/26)",
+   "lat": 38.6715911,
+   "lng": -90.3801731,
+   "lot": 0.2,
+   "note": "New 12/24, MLS 26078338 (Douglas Properties), Harvest Acres, Ladue SD; to-be-built 5-bed ~4,100 sq ft, construction early 2027. Status: active per 4salestlouis MARIS + Estately + Redfin district list, 12/26.",
+   "price": 1395000,
+   "source": "Redfin + 4salestlouis",
+   "sqft": 4124,
+   "status": "active",
+   "url": "https://www.redfin.com/MO/Saint-Louis/744-Cherry-Tree-Ln-63132/home/93462068",
+   "yearBuilt": 2026,
+   "id": "744-cherry-tree-ln"
   },
   {
    "address": "8 Granada Way, 63124",
